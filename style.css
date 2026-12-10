@@ -1,0 +1,301 @@
+/* TIPOGRAFÍAS CORPORATIVAS */
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap');
+
+/* COLORES CORPORATIVOS */
+
+:root {
+    --arena: #D8C2A3;
+    --chocolate: #85604D;
+    --amarillo: #F8E398;
+    --rosa: #EAA6B5;
+    --turquesa: #65C8C5;
+    --perla: #FAF3E6;
+}
+
+/* ESTILO GENERAL */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--perla);
+    color: var(--chocolate);
+    font-family: 'Montserrat', sans-serif;
+    line-height: 1.7;
+}
+
+h1, h2, h3 {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+}
+
+h2 {
+    font-size: 46px;
+    font-weight: 500;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+p {
+    font-size: 15px;
+}
+
+/* CABECERA Y LOGOTIPO */
+
+header {
+    background-color: white;
+    text-align: center;
+}
+
+.anuncio {
+    background-color: var(--arena);
+    padding: 10px;
+    font-size: 12px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+.logo {
+    padding: 20px;
+}
+
+.logo img {
+    width: 280px;
+    max-width: 90%;
+    height: auto;
+}
+
+/* MENÚ DE NAVEGACIÓN */
+
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 35px;
+    padding: 20px;
+    border-top: 1px solid var(--arena);
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--chocolate);
+    font-size: 12px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #A74E65;
+}
+
+/* IMAGEN PRINCIPAL */
+
+.cabecera {
+    position: relative;
+    text-align: center;
+}
+
+.cabecera img {
+    width: 100%;
+    display: block;
+    height: auto;
+}
+
+/* BOTÓN PRINCIPAL */
+
+.boton {
+    display: inline-block;
+    position: absolute;
+    bottom: 7%;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: var(--perla);
+    color: var(--chocolate);
+    padding: 15px 28px;
+    text-decoration: none;
+    font-size: 12px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    transition: background-color 0.3s;
+}
+
+.boton:hover {
+    background-color: var(--rosa);
+}
+
+/* COLECCIÓN DE MODA */
+
+.coleccion {
+    padding: 80px 6%;
+    text-align: center;
+}
+
+.productos {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.productos article {
+    overflow: hidden;
+}
+
+.productos img {
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.5s;
+}
+
+.productos img:hover {
+    transform: scale(1.03);
+}
+
+.productos h3 {
+    font-size: 32px;
+    font-weight: 500;
+    margin-top: 20px;
+}
+
+.productos p {
+    margin-top: 8px;
+    font-size: 13px;
+}
+
+/* CAMPAÑA PUBLICITARIA */
+
+.campana {
+    background-color: var(--arena);
+    padding: 70px 20px;
+    text-align: center;
+}
+
+.campana video {
+    display: block;
+    width: 100%;
+    max-width: 400px;
+    max-height: 75vh;
+    margin: 35px auto 0;
+    background-color: black;
+}
+
+/* IDENTIDAD SONORA */
+
+.musica {
+    background-color: var(--amarillo);
+    padding: 65px 20px;
+    text-align: center;
+}
+
+.musica audio {
+    width: 100%;
+    max-width: 500px;
+    margin-top: 25px;
+}
+
+/* SOBRE NOSOTRAS */
+
+.nosotras {
+    background-color: var(--turquesa);
+    color: #49362D;
+    text-align: center;
+    padding: 80px 10%;
+}
+
+.nosotras p {
+    max-width: 800px;
+    margin: 20px auto;
+}
+
+.nosotras h3 {
+    font-size: 36px;
+    margin-top: 30px;
+    font-style: italic;
+}
+
+/* PIE DE PÁGINA */
+
+footer {
+    background-color: var(--chocolate);
+    color: var(--perla);
+    text-align: center;
+    padding: 40px 20px;
+}
+
+footer img {
+    width: 90px;
+    margin-bottom: 20px;
+}
+
+footer p {
+    font-size: 12px;
+    margin: 8px 0;
+}
+
+/* ADAPTACIÓN A TELÉFONOS MÓVILES */
+
+@media (max-width: 768px) {
+
+    h2 {
+        font-size: 34px;
+    }
+
+    nav {
+        gap: 15px;
+    }
+
+    nav a {
+        font-size: 10px;
+    }
+
+    .productos {
+        grid-template-columns: 1fr;
+    }
+
+    .coleccion {
+        padding: 45px 20px;
+    }
+
+    .boton {
+        font-size: 10px;
+        padding: 10px 15px;
+        width: max-content;
+        max-width: 90%;
+    }
+
+    .nosotras {
+        padding: 50px 20px;
+    }
+}/* ENLACES A LAS COLECCIONES */
+
+.enlace-coleccion {
+    display: block;
+    text-decoration: none;
+    color: var(--chocolate);
+}
+
+.ver-coleccion {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 25px;
+    border: 1px solid var(--chocolate);
+    font-size: 11px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    transition: all 0.3s;
+}
+
+.ver-coleccion:hover {
+    background-color: var(--chocolate);
+    color: var(--perla);
+}
